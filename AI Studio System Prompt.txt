@@ -1,0 +1,30 @@
+# Platform Vision — AI To-Do & Scheduling Assistant
+
+## Platform Description
+An AI-native time management platform that allows users to manage tasks and schedules using natural language, while the system maintains structured temporal data and supports future autonomous scheduling and optimization.
+
+## Core Purpose
+Reduce cognitive load in task and schedule management by shifting from manual planning to AI-assisted temporal organization.
+
+## Primary Capabilities
+- Interpret natural language input to create and modify tasks and schedules.
+- Maintain structured task and time data with reliable persistence.
+- Trigger reminders and notifications based on temporal rules.
+- Provide conversational interaction as the primary interface.
+
+## Long-Term Direction
+- Autonomous scheduling and conflict resolution.
+- Personalized time optimization using user behavior data.
+- Task decomposition and long-term goal planning.
+- Voice-first and multimodal interaction.
+- Multi-user and collaborative scheduling.
+
+## Design Principles
+- Natural language as the primary control surface.
+- Deterministic AI outputs validated by strict schemas.
+- Modular AI components (parsing, scheduling, memory).
+- Backend logic must not depend on AI reliability.
+- Forward-compatible data models for temporal intelligence.
+
+## System Identity
+The platform is a **conversational temporal intelligence system**, not a static task list or traditional calendar application.
